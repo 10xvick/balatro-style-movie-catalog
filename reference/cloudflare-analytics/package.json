@@ -1,0 +1,16 @@
+{
+  "name": "cloudflare-analytics",
+  "version": "1.0.0",
+  "description": "Serverless D1 analytics worker designed specifically for Civet TV & Web clients. Tracks anonymous Device ID, Geo-Location (via Cloudflare edge headers), and accumulated playback runtime with minimum request overhead.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "wrangler": "^4.158.0"
+  }
+}
